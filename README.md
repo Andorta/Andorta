@@ -39,8 +39,8 @@ I am a software engineer with hands-on experience building REST APIs, microservi
 
 ## Featured Projects
 
-- [**verifyflow-kyc**](https://github.com/Andorta/verifyflow-kyc): Production-style KYC integration API with signed idempotent webhooks, PostgreSQL, Docker, and automated CI.
-- [**payments-reliability-milestone**](https://github.com/Andorta/payments-reliability-milestone): This repo is a small payments platform that demonstrates the core reliability patterns needed in real payment systems.
+- **[VerifyFlow KYC](https://github.com/Andorta/verifyflow-kyc)**: Production-style KYC integration API with signed, idempotent webhooks, PostgreSQL, Docker, and automated CI.
+- **[Payments Reliability Platform](https://github.com/Andorta/payments-reliability-milestone)**: Payment workflow demonstrating idempotency, safe retries, failure handling, and operational reliability.
 - [**UnityCondos**](https://github.com/Andorta/UnityCondos): Full-stack residency management system (React, Spring Boot, MySQL, JWT, Docker) for apartment communities, with real-time notifications and secure, auditable financial tracking.
 - [**LiquidityForecasting**](https://github.com/Andorta/LiquidityForecasting): REST API (Python, FastAPI, Pandas, SARIMAX, Docker) for multi-currency liquidity forecasting, automated reporting, and analytics integration.
 
