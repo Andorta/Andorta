@@ -1,6 +1,6 @@
 # Andorta
 
-**Building reliable software for complex, real-world problems.**
+**Backend engineer building reliable fintech APIs, payment systems, and KYC integrations with Java and Python.**
 
 ---
 
@@ -12,12 +12,17 @@ I am a software engineer with hands-on experience building REST APIs, microservi
 
 ## Skills & Technologies
 
-| Languages         | Java · Python · JavaScript · SQL · HTML · CSS         |
-|-------------------|------------------------------------------------------|
-| Frameworks/Libraries | React · Node.js · jQuery · AngularJS              |
-| Tools/DevOps      | Git · Docker · GitHub Actions (CI/CD) · AWS (EC2, S3) · Azure DevOps · Jira · Bash · Linux (Ubuntu/CentOS) · GitHub Copilot |
-| Methodologies     | Agile (Scrum/Kanban) · Test-Driven Development        |
-| Concepts          | REST APIs · Distributed Systems · SOA · Microservices · Applied Machine Learning |
+| Area | Technologies |
+|---|---|
+| Languages | Java · Python · JavaScript · SQL |
+| Backend | Spring Boot · FastAPI · Node.js · REST APIs |
+| Frontend | React · HTML · CSS |
+| Data & Persistence | PostgreSQL · MySQL · Flyway · Spring Data JPA · Hibernate · Pandas |
+| Testing | JUnit 5 · Mockito · AssertJ · MockMvc · Integration Testing · Test-Driven Development |
+| DevOps & Cloud | Git · Docker · Docker Compose · GitHub Actions · AWS (EC2, S3) · Azure DevOps · Linux · Bash |
+| Architecture & Integration | Webhooks · Idempotency · Transactional Workflows · Provider Integrations · Microservices |
+| Domain Focus | Payment Reliability · KYC Workflows · Financial Forecasting · Auditability |
+| Delivery | Agile · Scrum · Kanban · Jira |
 
 ---
 
@@ -34,10 +39,10 @@ I am a software engineer with hands-on experience building REST APIs, microservi
 
 ## Featured Projects
 
+- [**verifyflow-kyc**](https://github.com/Andorta/verifyflow-kyc): Production-style KYC integration API with signed idempotent webhooks, PostgreSQL, Docker, and automated CI.
+- [**payments-reliability-milestone**](https://github.com/Andorta/payments-reliability-milestone): This repo is a small payments platform that demonstrates the core reliability patterns needed in real payment systems.
 - [**UnityCondos**](https://github.com/Andorta/UnityCondos): Full-stack residency management system (React, Spring Boot, MySQL, JWT, Docker) for apartment communities, with real-time notifications and secure, auditable financial tracking.
 - [**LiquidityForecasting**](https://github.com/Andorta/LiquidityForecasting): REST API (Python, FastAPI, Pandas, SARIMAX, Docker) for multi-currency liquidity forecasting, automated reporting, and analytics integration.
-- [**Scoot-Proj**](https://github.com/Andorta/Scoot-Proj): Modern web application with a focus on usability and maintainability.
-- [**JobSalarySurvey**](https://github.com/Andorta/JobSalarySurvey): Data-driven project analyzing job salaries and market trends.
 
 ---
 
